@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #fff7fa; color: #482b37; line-height: 1.5; }
+header { background: #ffe0eb; padding: 22px 15px; text-align: center; }
+header h1 { color: #c93669; margin-bottom: 12px; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+nav a { color: #482b37; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #c93669; }
+.banner { margin: 25px auto; max-width: 1100px; padding: 65px 20px; text-align: center; background: linear-gradient(135deg,#ffe0eb,#fff0f5); border-radius: 18px; }
+.banner h2 { color: #c93669; font-size: 30px; margin: 8px 0; }
+.etiqueta { color: #a52b59; font-size: 12px; letter-spacing: 2px; font-weight: bold; }
+.botao, button { display: inline-block; border: 0; border-radius: 8px; padding: 11px 20px; margin-top: 14px; background: #c93669; color: white; text-decoration: none; font-weight: bold; cursor: pointer; }
+button:hover, .botao:hover { background: #a82350; }
+.titulo { text-align: center; margin: 30px 10px 15px; color: #c93669; }
+.produtos { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px; }
+.card { width: 245px; padding: 16px; text-align: center; background: white; border-radius: 14px; box-shadow: 0 3px 12px #e9c4d2; }
+.card img { width: 100%; height: 190px; object-fit: contain; }
+.card h3 { margin-top: 8px; }
+.preco { color: #c93669; font-weight: bold; margin-top: 5px; }
+.carrinho { max-width: 700px; margin: 30px auto; padding: 22px; text-align: center; background: #ffe8f0; border-radius: 14px; }
+.carrinho h2 { color: #c93669; }
+.carrinho ul { list-style: none; margin: 10px 0; }
+.carrinho li { padding: 4px; }
+.aviso { margin-top: 12px; font-size: 12px; color: #765967; }
+.texto { max-width: 780px; margin: 35px auto; padding: 20px; }
+.texto h2 { color: #c93669; margin: 12px 0; }
+.texto p { margin-bottom: 15px; }
+.passo { background: white; padding: 18px; margin: 14px 0; border-radius: 10px; box-shadow: 0 2px 8px #efd5df; }
+form { display: flex; flex-direction: column; gap: 9px; }
+input, textarea { width: 100%; padding: 12px; border: 1px solid #e5b8ca; border-radius: 8px; font: inherit; }
+textarea { min-height: 120px; resize: vertical; }
+footer { margin-top: 35px; padding: 20px; text-align: center; background: #ffe0eb; color: #694455; }
+@media (max-width: 600px) { .banner { margin: 15px; padding: 40px 15px; } .banner h2 { font-size: 24px; } .card { width: min(100%, 320px); } .texto { margin: 15px auto; } }

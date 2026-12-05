@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carmed Shop | Início</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Carmed Shop 💗</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="compras.html">Como comprar</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+</header>
+
+<main>
+    <section class="banner">
+        <p class="etiqueta">CUIDADO E COR PARA SEUS LÁBIOS</p>
+        <h2>Seu Carmed favorito está aqui!</h2>
+        <p>Encontre seu hidratante labial favorito.</p>
+        <a class="botao" href="produtos.html">Ver produtos</a>
+    </section>
+
+    <section>
+        <h2 class="titulo">Produtos em destaque</h2>
+        <div class="produtos">
+            <article class="card">
+                <img src="imagens/carmed-morango.svg" alt="Ilustração do Carmed Morango">
+                <h3>Carmed Morango</h3><p class="preco">R$ 15,00</p>
+                <button onclick="adicionarCarrinho('Carmed Morango', 15)">Comprar</button>
+            </article>
+            <article class="card">
+                <img src="imagens/carmed-cereja.svg" alt="Ilustração do Carmed Cereja">
+                <h3>Carmed Cereja</h3><p class="preco">R$ 15,00</p>
+                <button onclick="adicionarCarrinho('Carmed Cereja', 15)">Comprar</button>
+            </article>
+            <article class="card">
+                <img src="imagens/carmed-fini.svg" alt="Ilustração do Carmed Fini">
+                <h3>Carmed Fini</h3><p class="preco">R$ 18,00</p>
+                <button onclick="adicionarCarrinho('Carmed Fini', 18)">Comprar</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="carrinho">
+        <h2>Meu carrinho 🛒</h2>
+        <ul id="lista-carrinho"></ul>
+        <p id="quantidade">Produtos: 0</p>
+        <p id="total">Total: R$ 0,00</p>
+        <button onclick="finalizarCompra()">Finalizar compra</button>
+        <p class="aviso">Compra demonstrativa: não há pagamento real.</p>
+    </section>
+</main>
+<footer><p>Projeto escolar fictício • Carmed Shop</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
